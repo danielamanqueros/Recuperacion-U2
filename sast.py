@@ -39,7 +39,6 @@ def hacer_ping():
 
     return resultado.stdout
 
-
 # Corrección 3: Desactivar modo debug
 if __name__ == "__main__":
     app.run(debug=False)
