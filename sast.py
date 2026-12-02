@@ -19,6 +19,7 @@ def obtener_usuario():
     return str(usuarios)
 
 
+
 # Corrección 2: Command Injection (CWE-78)
 @app.route("/ping")
 def hacer_ping():
